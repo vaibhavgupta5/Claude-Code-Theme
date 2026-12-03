@@ -1,0 +1,13 @@
+{
+  "name": "claude-code-theme",
+  "owner": {
+    "name": "vaibhavgupta5"
+  },
+  "plugins": [
+    {
+      "name": "github-theme",
+      "source": "./github-theme",
+      "description": "GitHub light and dark theme with a faint animated grid and aurora"
+    }
+  ]
+}
